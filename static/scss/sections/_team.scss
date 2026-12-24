@@ -2,7 +2,15 @@
 /*--------------------------------------------------------------
 # Team Section
 --------------------------------------------------------------*/
+.team.section {
+  padding-top: 40px;
+}
+
 .team {
+  .section-title {
+    padding-bottom: 0;
+  }
+
   .team-member {
     width: 100%;
     max-width: 320px;

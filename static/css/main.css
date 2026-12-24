@@ -53,7 +53,7 @@
   --background-color: #ecc54b;
   --default-color: #424242;
   --heading-color: #643f06;
-  --accent-color: rgba(160, 23, 209, 0.957);
+  --accent-color: #5022af;
   --surface-color: #f1d479;
   --contrast-color: #ffffff;
 }
@@ -990,6 +990,17 @@ section,
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
+.about.section {
+  padding-bottom: 20px;
+}
+
+.about .about-img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
 .about .content h3 {
   font-size: 2rem;
   font-weight: 700;
@@ -1193,6 +1204,14 @@ section,
 /*--------------------------------------------------------------
 # Team Section
 --------------------------------------------------------------*/
+.team.section {
+  padding-top: 40px;
+}
+
+.team .section-title {
+  padding-bottom: 0;
+}
+
 .team .team-member {
   width: 100%;
   max-width: 320px;
