@@ -878,6 +878,15 @@ section,
   background-size: cover;
 }
 
+.hero .hero-tree {
+  display: block;
+  width: 100%;
+  max-width: 660px;
+  aspect-ratio: 800 / 458;
+  height: auto;
+  pointer-events: none;
+}
+
 .hero h1 {
   margin: 0 0 10px 0;
   font-size: 52px;
