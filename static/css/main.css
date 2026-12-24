@@ -1116,10 +1116,10 @@ section,
 }
 
 .services-2 .content .service-item {
-  background-color: var(--surface-color);
+  background-color: #ffefbc;
   padding: 20px 30px;
-  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-  border-left: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1177,28 +1177,8 @@ section,
   padding: 8px;
 }
 
-@media (min-width: 769px) {
-  .services-2 .content [class^="col-"]:nth-child(4n+4) .service-item {
-    border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-  }
-  .services-2 .content [class^="col-"]:nth-last-child(-n+4) .service-item {
-    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-  }
-}
-
-@media (max-width: 768px) {
-  .services-2 .content [class^="col-"]:nth-child(2n+2) .service-item {
-    border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-  }
-  .services-2 .content [class^="col-"]:last-child .service-item,
-.services-2 .content [class^="col-"]:nth-last-child(2) .service-item {
-    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-  }
-}
-
 @media (max-width: 576px) {
   .services-2 .content [class^="col-"] .service-item {
-    border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
     margin-bottom: 10px;
     display: flex;
     flex-direction: column;
