@@ -5,14 +5,22 @@
 .team {
   .team-member {
     width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
     transition: transform 0.3s ease-in-out;
     .member-img {
-      border-radius: 8px;
+      border-radius: 16px;
       overflow: hidden;
       aspect-ratio: 1;
       width: 100%;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
     }
 
     .social {
@@ -63,7 +71,7 @@
       background: var(--surface-color);
       margin: -50px 20px 0 20px;
       position: relative;
-      border-radius: 8px;
+      border-radius: 16px;
 
       h4 {
         font-weight: 500;
