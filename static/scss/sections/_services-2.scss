@@ -9,8 +9,12 @@
 .services-2 {
   .section-title {
     h2 {
-      color: var(--accent-color);
+      color: #33691e;
       font-size: 28px;
+
+      &:after {
+        background: #33691e;
+      }
     }
   }
 
